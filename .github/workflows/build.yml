@@ -15,7 +15,6 @@ jobs:
           mv ic_launcher.png app/src/main/res/mipmap-xxxhdpi/
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
-      - uses: android-actions/setup-android@v3
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: 8.7 }
       - name: Bundle JS libraries for offline use
